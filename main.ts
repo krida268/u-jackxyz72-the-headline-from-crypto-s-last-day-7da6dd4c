@@ -1,5 +1,5 @@
-import { mkdirSync as mkDir, writeFileSync as putText } from "node:fs";
-const outFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const headlineText = "Satoshi Finally Moves Coins; Spends Them on Rent";
-mkDir(outFolder, { recursive: true });
-putText(`${outFolder}/entry.txt`, headlineText + "\n");
+import { mkdirSync as mkDirHead, writeFileSync as wrHead } from "node:fs";
+const outDirHead = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const headlineText = "Bitcoin's Final Obituary Written by the Same Man Who Wrote the Previous 471";
+mkDirHead(outDirHead, { recursive: true });
+wrHead(`${outDirHead}/entry.txt`, headlineText);
